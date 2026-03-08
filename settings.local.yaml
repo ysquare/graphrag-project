@@ -1,0 +1,36 @@
+encoding_model: cl100k_base
+skip_workflows: []
+llm:
+  api_key: lm-studio
+  type: openai_chat
+  model: Qwen3.5-27B-GGUF
+  max_tokens: 4000
+  temperature: 0.0
+  top_p: 1.0
+  n: 1
+  max_retries: 3
+  request_timeout: 300
+  base_url: http://localhost:1234/v1
+embeddings:
+  api_key: lm-studio
+  type: openai_embedding
+  model: text-embedding-bge-m3
+  base_url: http://localhost:1234/v1
+storage:
+  type: file
+  base_dir: ../data/output/local
+cache:
+  type: file
+  base_dir: ../data/cache/local
+reporting:
+  type: file
+  base_dir: ../data/output/local_reports
+input:
+  file_type: text
+  base_dir: ../data/input
+  file_pattern: .*\.txt$
+async_mode: asyncio
+parallelization:
+  stagger: 0.5
+  num_threads: 4
+concurrent_requests: 4

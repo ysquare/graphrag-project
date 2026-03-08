@@ -1,0 +1,11 @@
+[project]
+name = "graphrag-project"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "graphrag>=3.0.6",
+    "openpyxl>=3.1.5",
+    "pymilvus[milvus_lite]>=2.4.0",
+    "tqdm>=4.66.0",
+]

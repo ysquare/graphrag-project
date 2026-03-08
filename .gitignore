@@ -1,0 +1,47 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyc
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+graphrag_venv/
+
+# Environment variables (sensitive!)
+.env
+.env.local
+.env.cloud
+.env.*.local
+.env.*.cloud
+
+# GraphRAG output and cache
+output/
+cache/
+logs/
+reports/
+excel_output/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Milvus data
+*.db
+lancedb/
